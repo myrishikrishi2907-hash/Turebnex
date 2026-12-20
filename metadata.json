@@ -1,0 +1,6 @@
+{
+  "name": "TurebNex",
+  "description": "Precision 3D CAD, Sketch, Modeling, Assembly, CAM, CAE, and Machine Hub engineering platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,187 @@
+@import "tailwindcss";
+
+:root,
+[data-theme="blue"] {
+  --tn-bg: #071426;
+  --tn-panel: #12243A;
+  --tn-panel-alt: #0D1B2E;
+  --tn-surface-hover: #1A314D;
+  --tn-surface-active: #1F3C5E;
+  --tn-primary: #0878D1;
+  --tn-secondary: #00A8E8;
+  --tn-highlight: #49B9FF;
+  --tn-on-primary: #FFFFFF;
+  --tn-text: #FFFFFF;
+  --tn-text-muted: #A9BDD4;
+  --tn-text-subtle: #7893B0;
+  --tn-border: #203957;
+  --tn-border-strong: #2E4F76;
+  --tn-viewport-bg: #09172A;
+  --tn-grid-minor: #152D4A;
+  --tn-grid-major: #264A73;
+  --tn-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+  color-scheme: dark;
+}
+
+[data-theme="red"] {
+  --tn-bg: #160A0D;
+  --tn-panel: #291419;
+  --tn-panel-alt: #1F0F13;
+  --tn-surface-hover: #361A21;
+  --tn-surface-active: #432029;
+  --tn-primary: #D62828;
+  --tn-secondary: #FF4545;
+  --tn-highlight: #FF7777;
+  --tn-on-primary: #FFFFFF;
+  --tn-text: #FFFFFF;
+  --tn-text-muted: #D8B4BC;
+  --tn-text-subtle: #A87C86;
+  --tn-border: #43212A;
+  --tn-border-strong: #5E2E3B;
+  --tn-viewport-bg: #1A0C10;
+  --tn-grid-minor: #31171D;
+  --tn-grid-major: #552833;
+  --tn-shadow: 0 10px 30px rgba(0, 0, 0, 0.42);
+  color-scheme: dark;
+}
+
+[data-theme="gold"] {
+  --tn-bg: #15120A;
+  --tn-panel: #292313;
+  --tn-panel-alt: #1F1A0E;
+  --tn-surface-hover: #372F1A;
+  --tn-surface-active: #453B21;
+  --tn-primary: #D4AF37;
+  --tn-secondary: #FFD166;
+  --tn-highlight: #FFE08A;
+  --tn-on-primary: #15120A;
+  --tn-text: #FFFFFF;
+  --tn-text-muted: #D4C8A5;
+  --tn-text-subtle: #A3946D;
+  --tn-border: #44391F;
+  --tn-border-strong: #5E4E2B;
+  --tn-viewport-bg: #19150C;
+  --tn-grid-minor: #302816;
+  --tn-grid-major: #544524;
+  --tn-shadow: 0 10px 30px rgba(0, 0, 0, 0.42);
+  color-scheme: dark;
+}
+
+[data-theme="black"] {
+  --tn-bg: #050505;
+  --tn-panel: #151515;
+  --tn-panel-alt: #0E0E0E;
+  --tn-surface-hover: #212121;
+  --tn-surface-active: #2B2B2B;
+  --tn-primary: #FFFFFF;
+  --tn-secondary: #AEB7C2;
+  --tn-highlight: #E5E5E5;
+  --tn-on-primary: #050505;
+  --tn-text: #FFFFFF;
+  --tn-text-muted: #B8C0C9;
+  --tn-text-subtle: #808994;
+  --tn-border: #2A2A2A;
+  --tn-border-strong: #404040;
+  --tn-viewport-bg: #080808;
+  --tn-grid-minor: #1D1D1D;
+  --tn-grid-major: #343434;
+  --tn-shadow: 0 10px 30px rgba(0, 0, 0, 0.55);
+  color-scheme: dark;
+}
+
+[data-theme="white"] {
+  --tn-bg: #F4F6F9;
+  --tn-panel: #FFFFFF;
+  --tn-panel-alt: #EBEEF3;
+  --tn-surface-hover: #E6ECF4;
+  --tn-surface-active: #D9E4F2;
+  --tn-primary: #1769AA;
+  --tn-secondary: #D4AF37;
+  --tn-highlight: #0878D1;
+  --tn-on-primary: #FFFFFF;
+  --tn-text: #18212B;
+  --tn-text-muted: #4C5D70;
+  --tn-text-subtle: #6E8094;
+  --tn-border: #D5DCE6;
+  --tn-border-strong: #B6C2D1;
+  --tn-viewport-bg: #E8EDF4;
+  --tn-grid-minor: #D2DAE6;
+  --tn-grid-major: #AEBCD0;
+  --tn-shadow: 0 10px 28px rgba(24, 33, 43, 0.08);
+  color-scheme: light;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    background-color: var(--tn-bg);
+    color: var(--tn-text);
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow: hidden;
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-display {
+    font-family: 'Manrope', 'Plus Jakarta Sans', sans-serif;
+    text-wrap: balance;
+  }
+
+  .font-mono-tech {
+    font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+    font-variant-numeric: tabular-nums;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--tn-highlight);
+    outline-offset: 2px;
+  }
+}
+
+.tn-scrollbar {
+  scrollbar-width: thin;
+  scrollbar-color: var(--tn-border-strong) transparent;
+}
+
+.tn-scrollbar::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.tn-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.tn-scrollbar::-webkit-scrollbar-thumb {
+  background-color: var(--tn-border-strong);
+  border-radius: 3px;
+}
+
+.tn-scrollbar::-webkit-scrollbar-thumb:hover {
+  background-color: var(--tn-text-subtle);
+}
+
+.tn-no-scrollbar {
+  scrollbar-width: none;
+}
+
+.tn-no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.tn-theme-surface {
+  transition: background-color 140ms cubic-bezier(0.16, 1, 0.3, 1),
+    border-color 140ms cubic-bezier(0.16, 1, 0.3, 1),
+    color 140ms cubic-bezier(0.16, 1, 0.3, 1);
+}

@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en" data-theme="blue">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>TurebNex — Precision Engineering Platform</title>
+    <meta
+      name="description"
+      content="TurebNex is a precision engineering platform for 3D CAD modeling, parametric sketching, assemblies, drafting, CAM toolpaths, CAE simulation, and machine hub management."
+    />
+    <meta property="og:title" content="TurebNex — Precision Engineering Platform" />
+    <meta
+      property="og:description"
+      content="Unified 3D CAD, Sketch, Modeling, Assembly, Drafting, CAM, CAE, and Machine Hub engineering workspace."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#071426" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="TurebNex" />
+    <link rel="icon" type="image/svg+xml" href="/icon.svg" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Manrope:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('turebnex-theme');
+          var valid = ['blue', 'red', 'gold', 'black', 'white'];
+          var theme = valid.indexOf(saved) !== -1 ? saved : 'blue';
+          document.documentElement.setAttribute('data-theme', theme);
+          var bgMap = {
+            blue: '#071426',
+            red: '#160A0D',
+            gold: '#15120A',
+            black: '#050505',
+            white: '#F4F6F9'
+          };
+          var meta = document.querySelector('meta[name="theme-color"]');
+          if (meta) meta.setAttribute('content', bgMap[theme]);
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
